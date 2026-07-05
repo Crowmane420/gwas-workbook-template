@@ -1,0 +1,53 @@
+project_name: example_gwas
+
+paths:
+  samples_tsv: data/samples.tsv
+  phenotypes_tsv: data/phenotypes.tsv
+  trait_manifest_tsv: data/trait_manifest.tsv
+  reference_fasta: reference/genome.fa
+  annotation_gff: reference/genes.gff3
+  output_dir: results
+  log_dir: logs
+
+threads:
+  bwa: 16
+  samtools: 8
+  bcftools_mpileup: 8
+  bcftools_call: 8
+  plink: 8
+
+alignment:
+  add_read_groups: true
+  platform: ILLUMINA
+  sort_memory: 2G
+
+variant_calling:
+  min_mapping_quality: 20
+  min_base_quality: 20
+  ploidy: diploid
+
+variant_filtering:
+  genotype_min_depth: 5
+  site_min_qual: 30
+  empirical_depth_low_quantile: 0.05
+  empirical_depth_high_quantile: 0.95
+  primary_maf: 0.03
+  primary_max_missing: 0.20
+  strict_maf: 0.05
+  strict_max_missing: 0.10
+
+sample_qc:
+  strict_sample_missingness_fail: 0.10
+  heterozygosity_sd: 3.0
+  relatedness_kinship_fail: 0.177
+  duplicate_like_kinship_fail: 0.354
+
+association:
+  covariate_pcs: 10
+  genome_wide_p_threshold: 5.0e-8
+  bonferroni_alpha: 0.05
+
+annotation:
+  candidate_window_bp: 100000
+  optional_de_table: data/differential_expression.tsv
+

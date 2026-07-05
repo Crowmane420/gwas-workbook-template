@@ -1,0 +1,51 @@
+# Raw and generated analysis data.
+# Keep this repository as a workbook/template, not as a data archive.
+
+data/*
+reference/*
+results/*
+logs/*
+
+!data/.gitkeep
+!reference/.gitkeep
+!results/.gitkeep
+!logs/.gitkeep
+
+# Common large genomics files.
+*.fastq
+*.fq
+*.fastq.gz
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+*.vcf
+*.vcf.gz
+*.bcf
+*.bcf.csi
+*.vcf.gz.tbi
+*.bed
+*.bim
+*.fam
+*.pgen
+*.pvar
+*.psam
+*.cXX.txt
+*.assoc.txt
+*.glm.linear
+
+# Intermediate and local runtime files.
+tmp/
+.snakemake/
+__pycache__/
+*.pyc
+*.log
+*.pid
+.DS_Store
+
+# Office/editor lock files.
+.~lock.*
+~$*
+

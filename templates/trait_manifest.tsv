@@ -1,0 +1,6 @@
+trait	units	type	higher_value_means	missing_value
+DSI	score	quantitative	more disease	NA
+Lesion_area	percent	quantitative	larger lesion	NA
+Fv_Fm	ratio	quantitative	better photosystem II efficiency	NA
+PI	index	quantitative	better performance index	NA
+

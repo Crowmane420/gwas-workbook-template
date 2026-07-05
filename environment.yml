@@ -1,0 +1,23 @@
+name: gwas-workbook
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+  - bwa
+  - samtools
+  - bcftools
+  - plink2
+  - gemma
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - seaborn
+  - pyyaml
+  - openpyxl
+  - pip
+  - pip:
+      - statsmodels
+

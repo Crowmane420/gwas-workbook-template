@@ -1,0 +1,4 @@
+sample_id	fastq_r1	fastq_r2	phenotype_id	include	notes
+Sample_001	data/raw/Sample_001_R1.fastq.gz	data/raw/Sample_001_R2.fastq.gz	Sample_001	1	example row
+Sample_002	data/raw/Sample_002_R1.fastq.gz	data/raw/Sample_002_R2.fastq.gz	Sample_002	1	example row
+
